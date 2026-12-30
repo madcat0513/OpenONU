@@ -33,6 +33,13 @@ jobs:
               znxt_zn515xg-d
               unionman_ung00a
               h3c_hm2004-du
+          - name: AN7583
+            artifact: an7583
+            subtarget: an7583
+            devices: >-
+              nokia_xg-040g-mf-ubi
+              fiberhome_hg5580a-ubi
+              vsol_v2902a-s
 
     steps:
       - name: Free disk space on runner
